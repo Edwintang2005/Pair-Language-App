@@ -8,5 +8,9 @@ enum AppSettings {
     /// Build the sentence remembers Read or Listen mode.
     static let sentenceDrillListens = "sentenceDrillListens"
 
-    static let allKeys = [checksSpeaking, sentenceDrillListens]
+    /// Chinese: pinyin under the characters in practice (flashcard fronts, tiles, answer buttons).
+    /// Off for reading practice, where the pinyin waits until you've answered.
+    static let showsPinyin = "showsPinyin"
+
+    static let allKeys = [checksSpeaking, sentenceDrillListens, showsPinyin]
 }

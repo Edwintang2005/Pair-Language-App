@@ -337,6 +337,7 @@ struct ReviewRoundView: View {
 
     @State private var queue: [String]
     @State private var revealed = false
+    @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
     @State private var reviewed = 0
 
     init(wordIDs: [String]) {
@@ -397,8 +398,8 @@ struct ReviewRoundView: View {
                         .font(.subheadline.weight(.medium))
                         .foregroundStyle(.secondary)
                 }
-                // Chinese pinyin stays hidden until the reveal, so you practise reading the characters.
-                HeadwordView(word: word, style: .flashcard, showsPinyin: revealed)
+                // With pinyin off, it stays hidden until the reveal, so you practise reading the characters.
+                HeadwordView(word: word, style: .flashcard, showsPinyin: showsPinyin || revealed)
                 SpeakButton(word: word, size: .title2)
                 if revealed {
                     Divider()

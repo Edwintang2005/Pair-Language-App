@@ -156,6 +156,8 @@ struct ChoiceQuestionCard: View {
     let onNext: () -> Void
 
     @State private var picked: String?
+    /// Chinese: pinyin under the word and the measure words. Off for reading practice.
+    @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
 
     private var drill: ChoiceDrill { question.kind }
     private var language: Language { question.word.language }
@@ -216,7 +218,7 @@ struct ChoiceQuestionCard: View {
             // The bare word: no coloured article, no measure word.
             Text(word.word)
                 .font(.system(size: word.language == .chinese ? 72 : 44, weight: .bold))
-            if let pinyin = word.pinyin {
+            if showsPinyin, let pinyin = word.pinyin {
                 Text(pinyin).font(.title3).foregroundStyle(.secondary)
             }
         case .plurals:
@@ -378,6 +380,11 @@ struct ChoiceQuestionCard: View {
             Group {
                 if drill == .tones {
                     TonePatternLabel(tones: Tones.tones(fromLabel: option))
+                } else if let pinyin = optionPinyin(option, in: question) {
+                    VStack(spacing: 1) {
+                        Text(option).font(font)
+                        Text(pinyin).font(.caption).foregroundStyle(.secondary)
+                    }
                 } else {
                     Text(label(option))
                         .font(font)
@@ -405,6 +412,12 @@ struct ChoiceQuestionCard: View {
         if option == question.answer || (option == picked && question.isCorrect(option)) { return .green }
         if option == picked { return .red }
         return nil
+    }
+
+    /// A measure word's pinyin, while you're answering with pinyin on, or once you've answered.
+    private func optionPinyin(_ option: String, in question: ChoiceQuestion) -> String? {
+        guard drill == .grammar, question.word.language == .chinese, showsPinyin || picked != nil else { return nil }
+        return MeasureWords.pinyin[option]
     }
 
     private func label(_ option: String) -> String {

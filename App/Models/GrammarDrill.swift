@@ -94,6 +94,19 @@ enum MeasureWords {
         "节": "sections: batteries, lessons, train carriages",
     ]
 
+    /// How each measure word is read, for the answer buttons. Covers everything in `uses`.
+    static let pinyin: [String: String] = [
+        "个": "gè", "位": "wèi", "口": "kǒu", "张": "zhāng", "条": "tiáo", "辆": "liàng", "本": "běn",
+        "杯": "bēi", "瓶": "píng", "壶": "hú", "碗": "wǎn", "顿": "dùn", "间": "jiān", "扇": "shàn",
+        "道": "dào", "所": "suǒ", "座": "zuò", "户": "hù", "段": "duàn", "块": "kuài", "只": "zhī",
+        "双": "shuāng", "件": "jiàn", "把": "bǎ", "种": "zhǒng", "家": "jiā", "架": "jià", "台": "tái",
+        "部": "bù", "棵": "kē", "盏": "zhǎn", "场": "chǎng", "份": "fèn", "次": "cì", "颗": "kē",
+        "斤": "jīn", "门": "mén", "片": "piàn", "朵": "duǒ", "匹": "pǐ", "头": "tóu", "面": "miàn",
+        "列": "liè", "句": "jù", "首": "shǒu", "幅": "fú", "套": "tào", "支": "zhī", "卷": "juǎn",
+        "顶": "dǐng", "床": "chuáng", "栋": "dòng", "幢": "zhuàng", "名": "míng", "管": "guǎn",
+        "根": "gēn", "封": "fēng", "副": "fù", "节": "jié",
+    ]
+
     /// Wrong answers the drill can offer. 个 comes first because it's the tempting guess.
     static let distractors = ["个", "张", "条", "辆", "本", "只", "件", "把", "杯", "位", "块", "间"]
 

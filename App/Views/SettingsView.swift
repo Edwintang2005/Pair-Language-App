@@ -8,6 +8,7 @@ struct SettingsView: View {
     @Environment(\.openURL) private var openURL
 
     @AppStorage(AppSettings.checksSpeaking) private var checksSpeaking = true
+    @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
     @State private var speechAvailability: SpeechCheck.Availability = .ready
     @Environment(\.scenePhase) private var scenePhase
     @State private var confirmingReset = false
@@ -28,6 +29,16 @@ struct SettingsView: View {
                 }
 
                 remindersSection
+
+                if progress.learning == .chinese {
+                    Section {
+                        Toggle("Show pinyin in practice", isOn: $showsPinyin)
+                    } header: {
+                        Text("Reading")
+                    } footer: {
+                        Text("Pinyin under the characters on flashcards, sentence tiles and answer buttons. Turn it off to practise reading the characters: the pinyin then waits until you've answered.")
+                    }
+                }
 
                 Section {
                     Toggle("Check my speaking", isOn: $checksSpeaking)

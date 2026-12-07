@@ -445,6 +445,15 @@ struct GrammarDrillTests {
         }
         for mw in MeasureWords.distractors { #expect(MeasureWords.uses[mw] != nil, "\(mw)") }
     }
+
+    @Test func everyMeasureWordHasMatchingPinyin() throws {
+        let content = try ContentLibrary.loadBundled()
+        #expect(Set(MeasureWords.pinyin.keys) == Set(MeasureWords.uses.keys))
+        for word in content.words.values {
+            guard let measure = word.measureWord else { continue }
+            #expect(MeasureWords.pinyin[measure.word] == measure.pinyin, "\(word.id): \(measure.word)")
+        }
+    }
 }
 
 @MainActor

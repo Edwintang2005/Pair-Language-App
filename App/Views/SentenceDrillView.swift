@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// "Build the sentence": an example sentence, shuffled into tiles, to tap back into order.
-/// In Listen mode you only hear it: no English, no pinyin. Marked by the app, and never touches
+/// In Listen mode you hear it instead of reading the English. Marked by the app, and never touches
 /// the review schedule.
 struct SentenceDrillView: View {
     let language: Language
@@ -117,12 +117,14 @@ struct SentenceDrillView: View {
 /// the shuffled tiles, and Check / Next. Used by the drill and by the mixed Practise round.
 struct SentencePuzzleCard: View {
     let puzzle: SentencePuzzle
-    /// Hear it instead of reading the English, and no pinyin on the tiles.
+    /// Hear it instead of reading the English.
     let listenOnly: Bool
     let nextTitle: String
     let onCheck: (Bool) -> Void
     let onNext: () -> Void
 
+    /// Chinese pinyin on the tiles. Off for reading practice: it appears once you've checked.
+    @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
     /// The tiles placed so far, in order.
     @State private var placed: [SentenceTile] = []
     @State private var checked = false
@@ -212,7 +214,7 @@ struct SentencePuzzleCard: View {
                 Button {
                     withAnimation(.snappy) { placed.removeAll { $0.id == tile.id } }
                 } label: {
-                    TileLabel(tile: tile, showsPinyin: !listenOnly || checked)
+                    TileLabel(tile: tile, showsPinyin: showsPinyin || checked)
                 }
                 .buttonStyle(.plain)
                 .allowsHitTesting(!checked)
@@ -243,7 +245,7 @@ struct SentencePuzzleCard: View {
                     guard !placed.contains(where: { $0.id == tile.id }) else { return }
                     withAnimation(.snappy) { placed.append(tile) }
                 } label: {
-                    TileLabel(tile: tile, showsPinyin: !listenOnly)
+                    TileLabel(tile: tile, showsPinyin: showsPinyin)
                 }
                 .buttonStyle(.plain)
                 .opacity(used ? 0.2 : 1)
@@ -267,7 +269,7 @@ struct SentencePuzzleCard: View {
             HStack(spacing: 6) {
                 Text("For")
                     .foregroundStyle(.secondary)
-                HeadwordView(word: puzzle.word, style: .medium, showsPinyin: false)
+                HeadwordView(word: puzzle.word, style: .medium)
                 Text("· \(puzzle.word.shortGloss)")
                     .foregroundStyle(.secondary)
             }
@@ -311,7 +313,6 @@ struct SentencePuzzleCard: View {
 /// One word tile: German as it is, Chinese with its pinyin underneath.
 private struct TileLabel: View {
     let tile: SentenceTile
-    /// Off in "Listen" mode, where you go by sound.
     var showsPinyin = true
 
     var body: some View {

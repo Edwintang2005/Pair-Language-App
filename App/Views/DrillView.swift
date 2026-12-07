@@ -32,6 +32,7 @@ struct DrillView: View {
 
     @State private var queue: [DrillCard]
     @State private var revealed = false
+    @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
     @State private var correct = 0
     @State private var missed: [DrillCard] = []
     @State private var answers: [Bool] = []
@@ -92,8 +93,8 @@ struct DrillView: View {
                     Text("What does it mean?")
                         .font(.headline)
                         .foregroundStyle(.secondary)
-                    // Pinyin waits for the reveal, so the characters get practised too.
-                    HeadwordView(word: word, style: .flashcard, showsPinyin: revealed)
+                    // With pinyin off, it waits for the reveal, so the characters get practised too.
+                    HeadwordView(word: word, style: .flashcard, showsPinyin: showsPinyin || revealed)
                     SpeakButton(word: word, size: .title2)
                     if revealed {
                         Divider()
