@@ -339,6 +339,9 @@ struct ReviewRoundView: View {
     @State private var revealed = false
     @AppStorage(AppSettings.showsPinyin) private var showsPinyin = true
     @State private var reviewed = 0
+    /// Words marked "Again" this round and not yet got right. They're due today until you do.
+    @State private var missed: Set<String> = []
+    @State private var confirmingLeave = false
 
     init(wordIDs: [String]) {
         _queue = State(initialValue: wordIDs)
@@ -348,7 +351,7 @@ struct ReviewRoundView: View {
         VStack(spacing: 16) {
             HStack(spacing: 12) {
                 Button {
-                    dismiss()
+                    if missedLeft.isEmpty { dismiss() } else { confirmingLeave = true }
                 } label: {
                     Image(systemName: "xmark")
                         .font(.body.weight(.semibold))
@@ -357,6 +360,18 @@ struct ReviewRoundView: View {
                 .buttonStyle(.borderless)
                 .tint(.secondary)
                 .accessibilityLabel("End review")
+                .confirmationDialog(leaveTitle, isPresented: $confirmingLeave, titleVisibility: .visible) {
+                    Button("Leave for tomorrow") {
+                        progress.postponeToTomorrow(missedLeft)
+                        dismiss()
+                    }
+                    Button("Keep for later today") { dismiss() }
+                    Button("Keep reviewing", role: .cancel) {}
+                } message: {
+                    Text(missedLeft.count == 1
+                         ? "Left for tomorrow, it comes first in tomorrow's review. Kept for today, it stays in Review and your reminders until you get it right."
+                         : "Left for tomorrow, they come first in tomorrow's review. Kept for today, they stay in Review and your reminders until you get them right.")
+                }
 
                 RoundProgress(done: reviewed, total: reviewed + queue.count)
                 Text(queue.isEmpty ? "Done" : "\(queue.count) left")
@@ -386,6 +401,16 @@ struct ReviewRoundView: View {
         .padding(.bottom, 8)
         .background(Color(.systemGroupedBackground))
         .onDisappear { Speaker.shared.stop() }
+    }
+
+    /// The missed words still waiting in this round.
+    private var missedLeft: [String] {
+        Array(Set(queue).intersection(missed)).sorted()
+    }
+
+    private var leaveTitle: String {
+        let count = missedLeft.count
+        return "\(count) word\(count == 1 ? "" : "s") you missed \(count == 1 ? "is" : "are") still waiting"
     }
 
     private func card(_ word: Word) -> some View {
@@ -436,7 +461,7 @@ struct ReviewRoundView: View {
                         Text(grade.title).font(.headline)
                         if let state = progress.review(for: word.id) {
                             let days = Scheduler.days(after: state, grade: grade)
-                            Text(days == 1 ? "tomorrow" : "\(days) days").font(.caption)
+                            Text(days == 0 ? "today" : days == 1 ? "tomorrow" : "\(days) days").font(.caption)
                         }
                     }
                     .frame(maxWidth: .infinity)
@@ -476,7 +501,12 @@ struct ReviewRoundView: View {
             reviewed += 1
             queue.removeFirst()
             // Forgotten words come round again at the end of this round.
-            if grade == .again { queue.append(word.id) }
+            if grade == .again {
+                queue.append(word.id)
+                missed.insert(word.id)
+            } else {
+                missed.remove(word.id)
+            }
             revealed = false
         }
     }

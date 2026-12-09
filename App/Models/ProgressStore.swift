@@ -160,6 +160,18 @@ final class ProgressStore {
         update { $0.reviews[wordID] = Scheduler.review(state, grade: grade, now: now, calendar: calendar) }
     }
 
+    /// "Leave for tomorrow": words due now move to the start of tomorrow, so today's badge and
+    /// reminders stop counting them. Words not yet due are left alone.
+    func postponeToTomorrow(_ wordIDs: [String], now: Date = .now, calendar: Calendar = .current) {
+        let today = calendar.startOfDay(for: now)
+        guard let tomorrow = calendar.date(byAdding: .day, value: 1, to: today) else { return }
+        let ids = wordIDs.filter { data.reviews[$0].map { $0.due <= now } ?? false }
+        guard !ids.isEmpty else { return }
+        update { data in
+            for id in ids { data.reviews[id]?.due = tomorrow }
+        }
+    }
+
     /// For getting back in step with your partner. Keeps review history.
     func setCurrentSession(_ number: Int) {
         guard number != data.currentSession else { return }

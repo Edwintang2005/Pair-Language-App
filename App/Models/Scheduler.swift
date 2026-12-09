@@ -59,14 +59,17 @@ enum Scheduler {
         }
         return ReviewState(
             box: box,
-            due: dueDate(box: box, from: now, calendar: calendar),
+            // A forgotten word stays due today. The round brings it back at the end, and if you
+            // leave before then, it's still waiting in Review rather than vanishing until tomorrow.
+            due: grade == .again ? calendar.startOfDay(for: now) : dueDate(box: box, from: now, calendar: calendar),
             lastReviewed: now,
             reviewCount: state.reviewCount + 1
         )
     }
 
-    /// Days until the next review if `state` is graded `grade`. Used to label the buttons.
+    /// Days until the next review if `state` is graded `grade`: 0 for "again" (today). Used to label the buttons.
     static func days(after state: ReviewState, grade: ReviewGrade) -> Int {
+        guard grade != .again else { return 0 }
         let box = review(state, grade: grade, now: .now).box
         return intervals[box - 1]
     }

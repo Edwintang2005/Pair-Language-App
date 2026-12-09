@@ -83,7 +83,10 @@ struct SchedulerTests {
 
     @Test func gradesMoveBoxes() {
         let start = ReviewState(box: 3, due: day(4, hour: 0))
-        #expect(Scheduler.review(start, grade: .again, now: day(4), calendar: calendar).box == 1)
+        let again = Scheduler.review(start, grade: .again, now: day(4, hour: 21), calendar: calendar)
+        #expect(again.box == 1)
+        #expect(again.due == day(4, hour: 0)) // still due today
+        #expect(Scheduler.days(after: start, grade: .again) == 0)
         let good = Scheduler.review(start, grade: .good, now: day(4), calendar: calendar)
         #expect(good.box == 4)
         #expect(good.due == day(12, hour: 0)) // box 4 = 8 days
@@ -101,6 +104,47 @@ struct SchedulerTests {
 struct ProgressStoreTests {
     private func session(_ content: ContentLibrary, _ n: Int) throws -> Session {
         try #require(content.session(n))
+    }
+
+    /// Leaving a review round part-way must not lose the words you got wrong: they stay due today.
+    @Test func forgottenWordsStayDueAfterLeavingARound() throws {
+        let content = try ContentLibrary.loadBundled()
+        let store = ProgressStore(fileURL: nil)
+        store.choose(learning: .german)
+        let s1 = try session(content, 1)
+        for id in s1.de { store.toggleTaught(id) }
+        store.finish(s1, now: day(4), calendar: calendar)
+
+        let due = store.dueWordIDs(now: day(5, hour: 9))
+        #expect(due.count == s1.de.count)
+        store.record(.again, for: due[0], now: day(5, hour: 9), calendar: calendar)
+        store.record(.good, for: due[1], now: day(5, hour: 9), calendar: calendar)
+        // Back later the same day: the forgotten one is still there, the remembered one isn't.
+        let later = store.dueWordIDs(now: day(5, hour: 20))
+        #expect(later.contains(due[0]))
+        #expect(!later.contains(due[1]))
+        #expect(later.count == s1.de.count - 1)
+    }
+
+    @Test func missedWordsCanBeLeftForTomorrow() throws {
+        let content = try ContentLibrary.loadBundled()
+        let store = ProgressStore(fileURL: nil)
+        store.choose(learning: .german)
+        let s1 = try session(content, 1)
+        for id in s1.de { store.toggleTaught(id) }
+        store.finish(s1, now: day(4), calendar: calendar)
+
+        let due = store.dueWordIDs(now: day(5, hour: 9))
+        store.record(.again, for: due[0], now: day(5, hour: 9), calendar: calendar)
+        store.record(.good, for: due[1], now: day(5, hour: 9), calendar: calendar)
+        let goodDue = try #require(store.review(for: due[1])).due
+        store.postponeToTomorrow([due[0], due[1]], now: day(5, hour: 10), calendar: calendar)
+
+        // The missed word moves to tomorrow; a word that wasn't due keeps its own date.
+        #expect(store.review(for: due[0])?.due == day(6, hour: 0))
+        #expect(store.review(for: due[1])?.due == goodDue)
+        #expect(!store.dueWordIDs(now: day(5, hour: 20)).contains(due[0]))
+        #expect(store.dueWordIDs(now: day(6, hour: 9)).contains(due[0]))
     }
 
     @Test func cannotFinishUntilAllFiveAreTaught() throws {
