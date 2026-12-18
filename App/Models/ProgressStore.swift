@@ -5,6 +5,9 @@ import Observation
 struct ProgressData: Codable, Equatable {
     /// The language this phone's owner is learning. `nil` until onboarding is done.
     var learning: Language?
+    /// Learning on your own, with no partner to teach you: you mark your words learned yourself,
+    /// and the teaching parts of the app are hidden.
+    var solo = false
     /// The session you're both on. Advances when "Finish session" is tapped.
     var currentSession: Int = 1
     /// Words in the current session the learner has marked as taught.
@@ -26,6 +29,7 @@ struct ProgressData: Codable, Equatable {
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         learning = try c.decodeIfPresent(Language.self, forKey: .learning)
+        solo = try c.decodeIfPresent(Bool.self, forKey: .solo) ?? false
         currentSession = try c.decodeIfPresent(Int.self, forKey: .currentSession) ?? 1
         taught = try c.decodeIfPresent(Set<String>.self, forKey: .taught) ?? []
         reviews = try c.decodeIfPresent([String: ReviewState].self, forKey: .reviews) ?? [:]
@@ -70,7 +74,9 @@ final class ProgressStore {
     // MARK: Reading
 
     var learning: Language? { data.learning }
-    var teaching: Language? { data.learning?.other }
+    /// The language you teach your partner. `nil` when learning on your own.
+    var teaching: Language? { data.solo ? nil : data.learning?.other }
+    var isSolo: Bool { data.solo }
     var currentSession: Int { data.currentSession }
     var completedCount: Int { data.completed.count }
     var learnedCount: Int { data.reviews.count }
@@ -133,6 +139,19 @@ final class ProgressStore {
 
     func choose(learning language: Language) {
         update { $0.learning = language }
+    }
+
+    func choose(learning language: Language, solo: Bool) {
+        update {
+            $0.learning = language
+            $0.solo = solo
+        }
+    }
+
+    /// Switch between learning with a partner and on your own. Progress stays as it is.
+    func setSolo(_ solo: Bool) {
+        guard solo != data.solo else { return }
+        update { $0.solo = solo }
     }
 
     func toggleTaught(_ wordID: String) {

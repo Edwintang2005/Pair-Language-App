@@ -21,10 +21,23 @@ struct SettingsView: View {
                 if let learning = progress.learning {
                     Section {
                         LabeledContent("Learning", value: "\(learning.flag) \(learning.name)")
-                        LabeledContent("Teaching", value: "\(learning.other.flag) \(learning.other.name)")
+                        if !progress.isSolo {
+                            LabeledContent("Teaching", value: "\(learning.other.flag) \(learning.other.name)")
+                        }
+                        Picker("How you learn", selection: Binding(
+                            get: { progress.isSolo },
+                            set: { progress.setSolo($0) }
+                        )) {
+                            Text("With a partner").tag(false)
+                            Text("On my own").tag(true)
+                        }
                         Button("Switch languages") { confirmingSwitch = true }
                     } header: {
                         Text("This phone")
+                    } footer: {
+                        Text(progress.isSolo
+                             ? "On your own, you mark your words learned yourself. With a partner, you also get their words to teach, and a quiz for them."
+                             : "With a partner, you teach each other. On your own, you mark your words learned yourself and the teaching parts are hidden.")
                     }
                 }
 
@@ -63,9 +76,11 @@ struct SettingsView: View {
                         LabeledContent("Current session", value: "\(progress.currentSession)")
                     }
                 } header: {
-                    Text("Keeping in step")
+                    Text(progress.isSolo ? "Session" : "Keeping in step")
                 } footer: {
-                    Text("Both phones should show the same session. If one of you gets ahead, set this to match. Your review history isn't affected.")
+                    Text(progress.isSolo
+                         ? "Jump to another session. Your review history isn't affected."
+                         : "Both phones should show the same session. If one of you gets ahead, set this to match. Your review history isn't affected.")
                 }
 
                 Section("Progress") {

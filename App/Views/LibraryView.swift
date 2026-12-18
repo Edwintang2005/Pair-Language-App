@@ -1,17 +1,19 @@
 import SwiftUI
 
-/// Every word so far, from session 1 up to the current one: yours and your partner's.
-/// Your own words only appear once your partner has taught them.
+/// Every word so far, from session 1 up to the current one: yours and (with a partner) theirs.
+/// Your own words only appear once you've been taught them, or marked them learned on your own.
 struct LibraryView: View {
     let learning: Language
 
     @Environment(ProgressStore.self) private var progress
     @Environment(ContentLibrary.self) private var content
 
-    @State private var showingTeaching = false
+    @State private var choosingTeaching = false
     @State private var search = ""
     @State private var selected: Word?
 
+    /// Your partner's words. Never on your own, even if you switched while they were showing.
+    private var showingTeaching: Bool { choosingTeaching && !progress.isSolo }
     private var language: Language { showingTeaching ? learning.other : learning }
 
     /// Sessions up to the current one, newest first, each with the words that should be shown.
@@ -33,14 +35,16 @@ struct LibraryView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section {
-                    Picker("Words", selection: $showingTeaching) {
-                        Text("Learning \(learning.name)").tag(false)
-                        Text("Teaching \(learning.other.name)").tag(true)
+                if !progress.isSolo {
+                    Section {
+                        Picker("Words", selection: $choosingTeaching) {
+                            Text("Learning \(learning.name)").tag(false)
+                            Text("Teaching \(learning.other.name)").tag(true)
+                        }
+                        .pickerStyle(.segmented)
+                        .listRowBackground(Color.clear)
+                        .listRowInsets(EdgeInsets())
                     }
-                    .pickerStyle(.segmented)
-                    .listRowBackground(Color.clear)
-                    .listRowInsets(EdgeInsets())
                 }
 
                 ForEach(sections, id: \.session.id) { section in
@@ -64,7 +68,9 @@ struct LibraryView: View {
                         ContentUnavailableView(
                             "No words yet",
                             systemImage: "books.vertical",
-                            description: Text("Your words appear here once your partner has taught them.")
+                            description: Text(progress.isSolo
+                                ? "Your words appear here once you've marked them learned on Today."
+                                : "Your words appear here once your partner has taught them.")
                         )
                     }
                 }

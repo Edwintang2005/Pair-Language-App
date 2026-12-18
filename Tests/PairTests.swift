@@ -147,6 +147,28 @@ struct ProgressStoreTests {
         #expect(store.dueWordIDs(now: day(6, hour: 9)).contains(due[0]))
     }
 
+    @Test func soloLearnersHaveNoPartnerWords() throws {
+        let content = try ContentLibrary.loadBundled()
+        let store = ProgressStore(fileURL: nil)
+        store.choose(learning: .chinese, solo: true)
+        #expect(store.isSolo)
+        #expect(store.teaching == nil)
+
+        // Marking all five learned finishes the session, as with a partner.
+        let s1 = try session(content, 1)
+        for id in s1.zh { store.toggleTaught(id) }
+        store.finish(s1, now: day(4), calendar: calendar)
+        #expect(store.currentSession == 2)
+        #expect(store.learnedCount == s1.zh.count)
+        #expect(store.partnerWordIDs(in: content).isEmpty)
+
+        // Switching to a partner keeps the progress and brings their words back.
+        store.setSolo(false)
+        #expect(store.teaching == .german)
+        #expect(store.partnerWordIDs(in: content) == s1.de)
+        #expect(store.learnedCount == s1.zh.count)
+    }
+
     @Test func cannotFinishUntilAllFiveAreTaught() throws {
         let content = try ContentLibrary.loadBundled()
         let store = ProgressStore(fileURL: nil)
@@ -321,6 +343,18 @@ struct ReminderPlannerTests {
         let decoded = try JSONDecoder().decode(ProgressData.self, from: Data(#"{"learning":"zh","currentSession":3}"#.utf8))
         #expect(decoded.reminders == nil)
         #expect(!decoded.reminderPromptDismissed)
+        #expect(!decoded.solo) // everyone before 1.2 learned with a partner
+    }
+
+    @Test func soloRemindersDontMentionAPartner() {
+        var solo = data()
+        solo.solo = true
+        let plan = ReminderPlanner.plan(data: solo, sessions: sessions, now: day(4), calendar: calendar)
+        #expect(plan.first?.body == "Five new words are ready when you are.")
+        var due = data(dueOn: [4])
+        due.solo = true
+        let review = ReminderPlanner.plan(data: due, sessions: sessions, now: day(4), calendar: calendar)
+        #expect(review.first?.body == "Then session 2, Me, you & us, is ready for you.")
     }
 }
 

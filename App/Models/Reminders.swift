@@ -62,7 +62,9 @@ enum ReminderPlanner {
 
             if due > 0 {
                 let body = if let pendingSession {
-                    "Then session \(pendingSession.number), \(pendingSession.theme), is ready for you both."
+                    data.solo
+                        ? "Then session \(pendingSession.number), \(pendingSession.theme), is ready for you."
+                        : "Then session \(pendingSession.number), \(pendingSession.theme), is ready for you both."
                 } else {
                     "A few minutes now keeps them stuck."
                 }
@@ -77,7 +79,7 @@ enum ReminderPlanner {
                 result.append(PlannedReminder(
                     date: fire,
                     title: "Session \(pendingSession.number): \(pendingSession.theme)",
-                    body: "Ready when you both are. Five words each.",
+                    body: data.solo ? "Five new words are ready when you are." : "Ready when you both are. Five words each.",
                     badge: 0,
                     tab: .today
                 ))

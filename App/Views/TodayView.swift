@@ -54,7 +54,9 @@ struct TodayView: View {
             ) {
                 Button("Nice") { finishedSession = nil }
             } message: {
-                Text("5 new words added to your review. Remember to finish the session on your partner's phone too.")
+                Text(progress.isSolo
+                     ? "5 new words added to your review."
+                     : "5 new words added to your review. Remember to finish the session on your partner's phone too.")
             }
         }
     }
@@ -67,18 +69,32 @@ struct TodayView: View {
             reminderPrompt
         }
 
-        starter(session)
-
-        SectionTitle(
-            title: "Your \(learning.name) words",
-            subtitle: "Tap Taught once your partner has taught you each one."
-        )
+        // The conversation starters and teaching are for two people.
+        if progress.isSolo {
+            SectionTitle(
+                title: "Your \(learning.name) words",
+                subtitle: "Listen, tap a word for examples, then tap Learned once it has stuck."
+            )
+        } else {
+            starter(session)
+            SectionTitle(
+                title: "Your \(learning.name) words",
+                subtitle: "Tap Taught once your partner has taught you each one."
+            )
+        }
         ForEach(content.words(in: session, language: learning)) { word in
-            LearnerRow(word: word, taught: progress.isTaught(word.id)) {
+            LearnerRow(word: word, taught: progress.isTaught(word.id), solo: progress.isSolo) {
                 withAnimation(.snappy) { progress.toggleTaught(word.id) }
             }
         }
 
+        if !progress.isSolo {
+            teachingSection(session)
+        }
+    }
+
+    @ViewBuilder
+    private func teachingSection(_ session: Session) -> some View {
         SectionTitle(
             title: "Teach them \(learning.other.name)",
             subtitle: "Tap a word for teaching notes."
@@ -112,13 +128,13 @@ struct TodayView: View {
                         .foregroundStyle(.orange)
                     Text("·")
                 }
-                Text("\(taught) of \(total) taught")
+                Text("\(taught) of \(total) \(doneWord)")
             }
             .font(.subheadline)
             .foregroundStyle(.secondary)
             ProgressView(value: Double(taught), total: Double(max(total, 1)))
                 .tint(.green)
-                .accessibilityLabel("\(taught) of \(total) words taught")
+                .accessibilityLabel("\(taught) of \(total) words \(doneWord)")
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -181,6 +197,9 @@ struct TodayView: View {
         .card()
     }
 
+    /// "learned" on your own, "taught" with a partner.
+    private var doneWord: String { progress.isSolo ? "learned" : "taught" }
+
     private func taughtCount(_ session: Session) -> Int {
         session.wordIDs(for: learning).filter(progress.isTaught).count
     }
@@ -205,8 +224,9 @@ struct TodayView: View {
         // Solid backing, so the words scrolling underneath don't show through the button.
         .background(Color(.systemGroupedBackground).opacity(0.97))
         .accessibilityHint(ready
-            ? "Adds your words to review and moves you both to the next session"
-            : "Mark all your words as taught first")
+            ? (progress.isSolo ? "Adds your words to review and moves you to the next session"
+                               : "Adds your words to review and moves you both to the next session")
+            : "Mark all your words as \(doneWord) first")
     }
 
     private var allDone: some View {
@@ -225,11 +245,17 @@ struct TodayView: View {
 
 }
 
-/// One of *your* words, as a compact row. The meaning stays hidden until your partner has taught it.
+/// One of *your* words, as a compact row. With a partner, the meaning stays hidden until they've
+/// taught it. On your own, it's there from the start, and you mark the word learned yourself.
 struct LearnerRow: View {
     let word: Word
     let taught: Bool
+    var solo = false
     let onToggle: () -> Void
+
+    /// Whether the meaning shows, and the row opens the full word.
+    private var open: Bool { taught || solo }
+    private var buttonTitle: String { solo ? "Learned" : "Taught" }
 
     @State private var showingDetail = false
 
@@ -241,7 +267,7 @@ struct LearnerRow: View {
         HStack(spacing: 10) {
             VStack(alignment: .leading, spacing: 3) {
                 HeadwordView(word: word, style: .medium)
-                Text(taught ? meaningLine : "Not taught yet")
+                Text(open ? meaningLine : "Not taught yet")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
@@ -256,14 +282,14 @@ struct LearnerRow: View {
                         .frame(width: 44, height: 44)
                 }
                 .buttonStyle(.borderless)
-                .accessibilityLabel("Taught")
-                .accessibilityHint("Hides the meaning again")
+                .accessibilityLabel(buttonTitle)
+                .accessibilityHint(solo ? "Marks it not learned yet" : "Hides the meaning again")
             } else {
-                Button("Taught", action: onToggle)
+                Button(buttonTitle, action: onToggle)
                     .font(.subheadline.weight(.semibold))
                     .buttonStyle(.bordered)
                     .buttonBorderShape(.capsule)
-                    .accessibilityHint("Shows the meaning")
+                    .accessibilityHint(solo ? "Marks the word learned" : "Shows the meaning")
             }
         }
         .card(padding: 14)
@@ -272,9 +298,9 @@ struct LearnerRow: View {
                 .strokeBorder(taught ? Color.green.opacity(0.45) : .clear, lineWidth: 1.5)
         }
         .contentShape(.rect)
-        // Once taught, the row opens the full word: examples, grammar and tips.
-        .onTapGesture { if taught { showingDetail = true } }
-        .accessibilityAddTraits(taught ? .isButton : [])
+        // Once taught (or straight away on your own), the row opens the full word: examples, grammar and tips.
+        .onTapGesture { if open { showingDetail = true } }
+        .accessibilityAddTraits(open ? .isButton : [])
         .sheet(isPresented: $showingDetail) {
             WordDetailView(word: word, isTeaching: false)
         }
