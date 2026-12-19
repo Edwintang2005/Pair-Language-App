@@ -122,10 +122,9 @@ struct WordDetailView: View {
                 ("Plural", noun.plural.map { "die \($0)" } ?? "usually none"),
             ], note: GrammarNotes.pattern(for: word))
         } else if let verb = word.verb {
-            let aux = verb.auxiliary == "sein" ? "ist" : "hat"
             grammarCard(rows: [
                 ("He / she / it", "er \(verb.present3sg)"),
-                ("Past (perfect)", "er \(aux) \(verb.participle)"),
+                ("Past (perfect)", "er \(verb.perfect)"),
             ])
         } else if let measure = word.measureWord {
             grammarCard(rows: [

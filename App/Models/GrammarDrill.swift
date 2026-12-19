@@ -227,8 +227,7 @@ enum GrammarNotes {
             return base + " Then ask for two of them: zwei \(plural)."
         }
         if let verb = word.verb {
-            let aux = verb.auxiliary == "sein" ? "ist" : "hat"
-            return "Have them say it about someone else, then in the past: er \(verb.present3sg), er \(aux) \(verb.participle)."
+            return "Have them say it about someone else, then in the past: er \(verb.present3sg), er \(verb.perfect)."
         }
         if let measure = word.measureWord {
             return "Point at one and have them count it: 一\(measure.word)\(word.word), then 两\(measure.word)\(word.word)."

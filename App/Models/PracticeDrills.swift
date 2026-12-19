@@ -232,9 +232,9 @@ enum Plurals {
 
 /// German past tense (Perfekt): pick "ist gegangen" from hat/ist × the right participle/a made-up one.
 enum PastTense {
-    /// Modal verbs are left out: people say "er konnte", not "er hat gekonnt". sich erinnern needs "sich".
+    /// Modal verbs are left out: people say "er konnte", not "er hat gekonnt".
     static let skipped: Set<String> = ["de-wollen", "de-moegen", "de-koennen", "de-muessen", "de-duerfen",
-                                       "de-sollen", "de-erinnern"]
+                                       "de-sollen"]
 
     static func isEligible(_ word: Word) -> Bool {
         // The headword has to be the infinitive (session 3 teaches "ist", not "sein").
@@ -247,9 +247,11 @@ enum PastTense {
         guard isEligible(word), let verb = word.verb, let fake = madeUpParticiple(for: word) else { return nil }
         let right = auxiliary(for: verb)
         let wrong = right == "ist" ? "hat" : "ist"
-        let answer = "\(right) \(verb.participle)"
-        let options = ["\(right) \(verb.participle)", "\(wrong) \(verb.participle)",
-                       "\(right) \(fake)", "\(wrong) \(fake)"].shuffled(using: &rng)
+        // Reflexive verbs keep their "sich" in every option: "hat sich gefreut".
+        let sich = verb.reflexive == true ? "sich " : ""
+        let answer = "\(right) \(sich)\(verb.participle)"
+        let options = [answer, "\(wrong) \(sich)\(verb.participle)",
+                       "\(right) \(sich)\(fake)", "\(wrong) \(sich)\(fake)"].shuffled(using: &rng)
         return ChoiceQuestion(word: word, options: options, answer: answer, accepted: [answer], kind: .pastTense)
     }
 

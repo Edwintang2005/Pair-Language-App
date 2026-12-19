@@ -1400,6 +1400,706 @@
       "conversationStarter": "Celebrate: you have taught each other a thousand words! Each give a little speech in the other's language: your favourite word, your funniest mistake, and what made this year unforgettable. Then agree on your next step together: a trip, a film without subtitles, a phone call with the family.",
       "de": ["de-abschluss", "de-weitermachen", "de-schritt", "de-unvergesslich", "de-wunderbar"],
       "zh": ["zh-ji-xu", "zh-zhi-de", "zh-bu-step", "zh-nan-wang", "zh-jing-cai"]
+    },
+    {
+      "number": 201,
+      "theme": "Sweeping, mopping & dusting",
+      "conversationStarter": "Clean one room together and say everything you do out loud, one of you in German and the other in Chinese. Then swap languages and jobs, and inspect each other's work: sauber, or still 脏?",
+      "de": ["de-staub", "de-besen", "de-wischen", "de-staubsauger", "de-eimer"],
+      "zh": ["zh-sao-di", "zh-tuo-di", "zh-ca", "zh-zang", "zh-xi-chen-qi"]
+    },
+    {
+      "number": 202,
+      "theme": "Washing up",
+      "conversationStarter": "Do tonight's dishes as a team: one washes, one dries. Name every object and every action in the other's language, and agree in both languages who washes up tomorrow.",
+      "de": ["de-abwaschen", "de-spuelmittel", "de-schwamm", "de-abtrocknen", "de-spuele"],
+      "zh": ["zh-xi-wan", "zh-shui-long-tou", "zh-ma-bu", "zh-xi-jie-jing", "zh-pao-soak"]
+    },
+    {
+      "number": 203,
+      "theme": "Rubbish & recycling",
+      "conversationStarter": "Empty your bins together and decide where each thing goes, explaining in the other's language. Then compare how rubbish is sorted and collected in Germany and in China.",
+      "de": ["de-muelleimer", "de-tuete", "de-wegwerfen", "de-pfand", "de-altpapier"],
+      "zh": ["zh-la-ji-tong", "zh-su-liao-dai", "zh-dao-pour", "zh-fen-lei", "zh-hui-shou"]
+    },
+    {
+      "number": 204,
+      "theme": "Steaming, stirring & peeling",
+      "conversationStarter": "Choose a simple dish and talk each other through it step by step: one gives instructions in German, the other in Chinese. Which cooking methods does each of your home kitchens use most?",
+      "de": ["de-daempfen", "de-umruehren", "de-giessen", "de-schaelen", "de-deckel"],
+      "zh": ["zh-zheng", "zh-zha", "zh-dun", "zh-ban-mix", "zh-gai-zi"]
+    },
+    {
+      "number": 205,
+      "theme": "Flour, dough & honey",
+      "conversationStarter": "Make dough together, for dumplings, buns or a cake. One reads out the ingredients in German and the other in Chinese, and each of you says what your family bakes or steams at home.",
+      "de": ["de-mehl", "de-teig", "de-sahne", "de-honig", "de-mischen"],
+      "zh": ["zh-mian-fen", "zh-bao-zi", "zh-man-tou", "zh-rou-knead", "zh-feng-mi"]
+    },
+    {
+      "number": 206,
+      "theme": "Herbs & spices",
+      "conversationStarter": "Open the spice cupboard, close your eyes in turn and smell: guess the spice and say what it is in the other's language. Then tell each other which flavours taste like home.",
+      "de": ["de-gewuerz", "de-wuerzen", "de-senf", "de-zimt", "de-ingwer"],
+      "zh": ["zh-cong-scallion", "zh-xiang-cai", "zh-tiao-liao", "zh-hu-jiao", "zh-ma-numbing"]
+    },
+    {
+      "number": 207,
+      "theme": "At the market",
+      "conversationStarter": "Play market: one of you sells fruit and vegetables, the other chooses, asks if it's fresh and ripe and has it weighed. Do it once in German and once in Chinese, with prices.",
+      "de": ["de-markt", "de-stand", "de-aussuchen", "de-frisch", "de-reif"],
+      "zh": ["zh-cai-shi-chang", "zh-xin-xian", "zh-cheng-weigh", "zh-tiao-pick", "zh-tan-zi"]
+    },
+    {
+      "number": 208,
+      "theme": "The shopping list",
+      "conversationStarter": "Write this week's shopping list together, half in German and half in Chinese. Check the fridge and cupboards first and tell each other what has run out and what is past its date.",
+      "de": ["de-einkaufen", "de-einkaufszettel", "de-dose", "de-packung", "de-haltbar"],
+      "zh": ["zh-mai-cai", "zh-qing-dan", "zh-guan-tou", "zh-guo-qi", "zh-ri-yong-pin"]
+    },
+    {
+      "number": 209,
+      "theme": "Meat & seafood",
+      "conversationStarter": "Tell each other what was on the table at your family's big meals: which meat, which fish, who cooked. Then plan a dinner together and order the ingredients at an imaginary counter in the other's language.",
+      "de": ["de-rindfleisch", "de-schinken", "de-metzger", "de-scheibe", "de-roh"],
+      "zh": ["zh-niu-rou", "zh-zhu-rou", "zh-xia-shrimp", "zh-hai-xian", "zh-pai-gu"]
+    },
+    {
+      "number": 210,
+      "theme": "The bakery & street breakfast",
+      "conversationStarter": "Describe a typical breakfast bought on the way to work, in a German bakery and at a Chinese street stall. Order for each other in the other's language, then decide which one you'll have this Sunday.",
+      "de": ["de-baeckerei", "de-broetchen", "de-brezel", "de-knusprig", "de-marmelade"],
+      "zh": ["zh-you-tiao", "zh-dou-jiang", "zh-jian-bing", "zh-xiao-chi", "zh-da-bao"]
+    },
+    {
+      "number": 211,
+      "theme": "At the post office",
+      "conversationStarter": "Write each other a short card or letter in the other's language, and address the envelope the German way and the Chinese way. Then role-play sending a parcel to your partner's family.",
+      "de": ["de-brief", "de-briefmarke", "de-briefkasten", "de-umschlag", "de-postkarte"],
+      "zh": ["zh-ming-xin-pian", "zh-ji-post", "zh-you-piao", "zh-xin-feng", "zh-bao-guo"]
+    },
+    {
+      "number": 212,
+      "theme": "At the hairdresser's",
+      "conversationStarter": "Play hairdresser: one is the customer and explains exactly what they want, the other asks questions and comments. Swap roles and languages, then describe your worst haircut ever.",
+      "de": ["de-frisur", "de-faerben", "de-foehnen", "de-kamm", "de-rasieren"],
+      "zh": ["zh-fa-xing", "zh-ran", "zh-tang-perm", "zh-chui", "zh-shu-zi-comb"]
+    },
+    {
+      "number": 213,
+      "theme": "Something's broken",
+      "conversationStarter": "Walk through your home and find everything that drips, sticks or doesn't work. Describe each problem in the other's language, then phone an imaginary repairman and explain what's wrong.",
+      "de": ["de-handwerker", "de-wasserhahn", "de-tropfen", "de-verstopft", "de-heizung"],
+      "zh": ["zh-lou-shui", "zh-du-block", "zh-shi-fu", "zh-ma-tong", "zh-nuan-qi"]
+    },
+    {
+      "number": 214,
+      "theme": "Tools & fixing things",
+      "conversationStarter": "Get out your toolbox, or draw one. Name each tool in both languages, then give each other small instructions: hang a picture, fix a chair, wrap a parcel. Who is the handier one?",
+      "de": ["de-werkzeug", "de-hammer", "de-nagel", "de-schraube", "de-bohren"],
+      "zh": ["zh-gong-ju", "zh-chui-zi", "zh-ding-zi", "zh-jian-dao", "zh-jiao-dai"]
+    },
+    {
+      "number": 215,
+      "theme": "Switches & sockets",
+      "conversationStarter": "Give each other a tour of one room: where are the sockets and switches, and what is plugged in where? Then tell each other in the other's language about a power cut you remember.",
+      "de": ["de-steckdose", "de-stecker", "de-schalter", "de-gluehbirne", "de-kabel"],
+      "zh": ["zh-cha-zuo", "zh-cha-plug", "zh-kai-guan", "zh-deng-pao", "zh-ting-dian"]
+    },
+    {
+      "number": 216,
+      "theme": "Sewing & the dry cleaner's",
+      "conversationStarter": "Find a piece of clothing that needs repairing: a missing button, a hole, a stuck zip. Explain the problem in the other's language and decide: sew it yourself, take it to a shop, or throw it away?",
+      "de": ["de-reinigung", "de-naehen", "de-knopf", "de-reissverschluss", "de-loch"],
+      "zh": ["zh-gan-xi", "zh-feng-sew", "zh-kou-zi", "zh-la-lian", "zh-po"]
+    },
+    {
+      "number": 217,
+      "theme": "Neighbours & the building",
+      "conversationStarter": "Describe your neighbours to each other in the other's language: who lives upstairs, downstairs and next door, and who is noisy? Then compare a German block of flats with a Chinese housing estate.",
+      "de": ["de-klingeln", "de-keller", "de-treppenhaus", "de-hausmeister", "de-vermieter"],
+      "zh": ["zh-qiao-men", "zh-ge-bi", "zh-fang-dong", "zh-lou-xia", "zh-xiao-qu"]
+    },
+    {
+      "number": 218,
+      "theme": "The heart of the city",
+      "conversationStarter": "Each describe the centre of your home town in the other's language: the main square, a bridge, the tallest building, your favourite street. Draw a little map while your partner talks.",
+      "de": ["de-platz", "de-bruecke", "de-gebaeude", "de-innenstadt", "de-viertel"],
+      "zh": ["zh-guang-chang", "zh-qiao", "zh-da-lou", "zh-shi-zhong-xin", "zh-jie-street"]
+    },
+    {
+      "number": 219,
+      "theme": "Crossing the street",
+      "conversationStarter": "On your next walk, take turns as the guide: say in the other's language where to cross, when to wait and what to watch out for. Compare how traffic and pedestrians behave in Germany and in China.",
+      "de": ["de-fussgaenger", "de-buergersteig", "de-kreuzung", "de-ueberqueren", "de-zebrastreifen"],
+      "zh": ["zh-ma-lu", "zh-hong-lv-deng", "zh-xing-ren", "zh-ren-xing-dao", "zh-ban-ma-xian"]
+    },
+    {
+      "number": 220,
+      "theme": "Library, toilets & opening hours",
+      "conversationStarter": "Ask each other about five places near you: when do they open and close, and what can you do or borrow there? Answer in the other's language, then compare Sunday opening in Germany and in China.",
+      "de": ["de-bibliothek", "de-ausleihen", "de-spielplatz", "de-geoeffnet", "de-geschlossen"],
+      "zh": ["zh-tu-shu-guan", "zh-jie-borrow", "zh-kai-men", "zh-guan-men", "zh-ce-suo"]
+    },
+    {
+      "number": 221,
+      "theme": "Jobs & professions",
+      "conversationStarter": "Ask each other, in the other's language, what three people in your families do for a living, and what you wanted to be as a child. Then each name one job you would never want to do, and say why.",
+      "de": ["de-beruf", "de-ingenieur", "de-verkaeufer", "de-koch", "de-selbststaendig"],
+      "zh": ["zh-zhi-ye", "zh-gong-cheng-shi", "zh-chu-shi", "zh-si-ji", "zh-dang"]
+    },
+    {
+      "number": 222,
+      "theme": "Teams & departments",
+      "conversationStarter": "Draw your workplace, or a made-up company, as a little chart: who leads, who is in which team, who is responsible for what. Explain it to each other in the other's language, and say whose job you'd most like to swap with for a week.",
+      "de": ["de-abteilung", "de-mitarbeiter", "de-team", "de-zustaendig", "de-leiten"],
+      "zh": ["zh-bu-men", "zh-jing-li", "zh-fu-ze", "zh-tuan-dui", "zh-ling-dao"]
+    },
+    {
+      "number": 223,
+      "theme": "Meetings & presentations",
+      "conversationStarter": "Hold a two-person meeting about your next holiday or weekend. One of you presents a plan in the other's language; the other asks questions and takes the minutes. Then swap languages, discuss, and decide.",
+      "de": ["de-besprechung", "de-teilnehmen", "de-vereinbaren", "de-praesentation", "de-protokoll"],
+      "zh": ["zh-hui-yi-meeting", "zh-tao-lun", "zh-can-jia", "zh-bao-gao", "zh-qu-xiao"]
+    },
+    {
+      "number": 224,
+      "theme": "Tasks & deadlines",
+      "conversationStarter": "Each write tomorrow's to-do list in the other's language, then explain it: what is urgent, what can wait, and what do you keep putting off? Help each other plan the order, and promise to get one thing done by tomorrow evening.",
+      "de": ["de-aufgabe", "de-frist", "de-erledigen", "de-dringend", "de-ueberstunde"],
+      "zh": ["zh-ren-wu", "zh-an-pai", "zh-gan", "zh-xiao-lv", "zh-tuo"]
+    },
+    {
+      "number": 225,
+      "theme": "Career, promotion & retirement",
+      "conversationStarter": "Tell each other your career story in the other's language: your first job or internship, your proudest moment, and where you'd like to be in ten years. Then dream aloud: what will you do all day when you retire?",
+      "de": ["de-karriere", "de-befoerdern", "de-gehaltserhoehung", "de-praktikum", "de-rente"],
+      "zh": ["zh-sheng-zhi", "zh-tui-xiu", "zh-shi-xi", "zh-hang-ye", "zh-chuang-ye"]
+    },
+    {
+      "number": 226,
+      "theme": "Shifts, part-time & business trips",
+      "conversationStarter": "Compare your working weeks in the other's language: your hours, days at home, shifts and trips. Design your dream working week together, then role-play asking a strict boss for a day off.",
+      "de": ["de-homeoffice", "de-teilzeit", "de-schicht", "de-dienstreise", "de-freinehmen"],
+      "zh": ["zh-chu-chai", "zh-qing-jia", "zh-zhi-ban", "zh-jian-zhi", "zh-quan-zhi"]
+    },
+    {
+      "number": 227,
+      "theme": "Courses & skills",
+      "conversationStarter": "Each teach the other a small skill in five minutes, speaking the language your partner is learning: folding a dumpling, a card trick, a keyboard shortcut. Then tell each other which course you'd sign up for if you had one free evening a week.",
+      "de": ["de-kurs", "de-faehigkeit", "de-beibringen", "de-talent", "de-fortbildung"],
+      "zh": ["zh-neng-li", "zh-bao-ming", "zh-pei-xun", "zh-shu-lian", "zh-ji-chu"]
+    },
+    {
+      "number": 228,
+      "theme": "Notes, focus & revision",
+      "conversationStarter": "Show each other how you really study: your notes, your tricks for remembering words, the place where you concentrate best. Explain it in the other's language, then test each other on five words from last week.",
+      "de": ["de-notiz", "de-konzentrieren", "de-auswendig", "de-fach", "de-semester"],
+      "zh": ["zh-fu-xi", "zh-bi-ji", "zh-zhuan-xin", "zh-zhuan-ye", "zh-xue-qi"]
+    },
+    {
+      "number": 229,
+      "theme": "Keyboards, keys & chargers",
+      "conversationStarter": "Point at everything on your desks and in your bags, and name it in the other's language. Then dictate one short sentence to each other to type on the other's keyboard: who finds ü and ß, or the right characters, first?",
+      "de": ["de-tastatur", "de-laptop", "de-ladegeraet", "de-taste", "de-tippen"],
+      "zh": ["zh-jian-pan", "zh-shu-biao", "zh-chong-dian-qi", "zh-an", "zh-da-zi"]
+    },
+    {
+      "number": 230,
+      "theme": "Logging in & updating",
+      "conversationStarter": "Guide each other through an app on your phone in the other's language, without touching the screen yourself: log in, open the settings, change this. Then confess how many accounts and passwords you have forgotten.",
+      "de": ["de-anmelden", "de-benutzername", "de-herunterladen", "de-aktualisieren", "de-einstellung"],
+      "zh": ["zh-deng-lu", "zh-zhu-ce", "zh-zhang-hao", "zh-geng-xin", "zh-she-zhi"]
+    },
+    {
+      "number": 231,
+      "theme": "Crashes & no signal",
+      "conversationStarter": "Act out a call to tech support. One of you has a problem (no signal, a frozen screen, nothing works) and describes it in the other's language; the other gives calm instructions. Then swap roles and languages.",
+      "de": ["de-abstuerzen", "de-empfang", "de-stoerung", "de-funktionieren", "de-einschalten"],
+      "zh": ["zh-si-ji-crash", "zh-xin-hao", "zh-chong-qi", "zh-ka", "zh-lian-connect"]
+    },
+    {
+      "number": 232,
+      "theme": "Websites, searching & ads",
+      "conversationStarter": "Each search online for the same thing, a recipe or a weekend trip, but in the language you're learning. Read out what you typed and what you clicked on, and compare what you found. Whose internet has more adverts?",
+      "de": ["de-webseite", "de-googeln", "de-klicken", "de-werbung", "de-browser"],
+      "zh": ["zh-wang-zhan", "zh-sou", "zh-lian-jie", "zh-guang-gao", "zh-liu-liang"]
+    },
+    {
+      "number": 233,
+      "theme": "Emails, replies & group chats",
+      "conversationStarter": "Write each other a short, very formal email in the other's language, with a subject line, a greeting, a request and a sign-off, and read it aloud. Then reply the way you'd really text each other, and laugh at the difference.",
+      "de": ["de-anhang", "de-weiterleiten", "de-betreff", "de-entwurf", "de-bescheid"],
+      "zh": ["zh-hui-fu", "zh-zhuan-fa", "zh-fu-jian", "zh-qun", "zh-tong-zhi"]
+    },
+    {
+      "number": 234,
+      "theme": "Borrowing, owing & affording",
+      "conversationStarter": "Plan a month's budget for an imaginary couple: income, rent, food, fun. Discuss in the other's language what they can afford and what they can't. Then admit who still owes whom a coffee.",
+      "de": ["de-einkommen", "de-ausgabe", "de-leisten", "de-leihen", "de-kredit"],
+      "zh": ["zh-dai-kuan", "zh-qian-owe", "zh-shou-ru", "zh-yu-suan", "zh-mai-de-qi"]
+    },
+    {
+      "number": 235,
+      "theme": "Contracts & small print",
+      "conversationStarter": "Pick a contract you both know, a phone plan, the flat or the gym, and explain its terms to each other in the other's language: how long it runs, when it ends, what happens if something breaks. Would you sign it again?",
+      "de": ["de-abschliessen", "de-verlaengern", "de-gueltig", "de-bedingung", "de-schaden"],
+      "zh": ["zh-tiao-jian", "zh-dao-qi", "zh-pei-compensate", "zh-you-xiao", "zh-shou-xu"]
+    },
+    {
+      "number": 236,
+      "theme": "Prices & receipts",
+      "conversationStarter": "Compare prices then and now, and between your two countries: a coffee, a train ticket, the rent. Say them in the other's language and decide what is good value where. Then role-play asking a waiter for a receipt.",
+      "de": ["de-preis", "de-quittung", "de-betrag", "de-erhoehen", "de-guenstig"],
+      "zh": ["zh-jia-ge", "zh-zhang", "zh-fa-piao", "zh-hua-suan", "zh-bao-xiao"]
+    },
+    {
+      "number": 237,
+      "theme": "Checking in & checking out",
+      "conversationStarter": "Role-play arriving at a hotel. One of you is the receptionist and speaks your own language; the other checks in, asks about breakfast and wifi, and complains about one thing in the room. Then swap roles and languages.",
+      "de": ["de-rezeption", "de-doppelzimmer", "de-reservieren", "de-uebernachten", "de-unterkunft"],
+      "zh": ["zh-qian-tai", "zh-ru-zhu", "zh-tui-fang", "zh-shuang-ren-jian", "zh-min-su"]
+    },
+    {
+      "number": 238,
+      "theme": "Borders & customs",
+      "conversationStarter": "Play border control. The officer asks, in their own language: where are you going, how long are you staying, anything to declare? The traveller answers; then swap. Afterwards tell each other your worst airport story.",
+      "de": ["de-grenze", "de-zoll", "de-reisepass", "de-visum", "de-einreisen"],
+      "zh": ["zh-hai-guan", "zh-ru-jing", "zh-an-jian", "zh-deng-ji-pai", "zh-huan-qian"]
+    },
+    {
+      "number": 239,
+      "theme": "Sightseeing & guided tours",
+      "conversationStarter": "Be each other's tour guide. Pick a place you know well, your home town or a favourite city, and give a three-minute tour in the other's language: what to see, what the tickets cost, which souvenir to buy. The tourist asks at least three questions.",
+      "de": ["de-sehenswuerdigkeit", "de-besichtigen", "de-fuehrung", "de-eintritt", "de-tourist"],
+      "zh": ["zh-can-guan", "zh-dao-you", "zh-men-piao", "zh-you-ke", "zh-ji-nian-pin"]
+    },
+    {
+      "number": 240,
+      "theme": "Changing trains & finding your seat",
+      "conversationStarter": "Plan a train journey across each other's country with a real timetable. Explain the route in the other's language: when you set off, where you change, how long you have, which platform. Then compare German trains with Chinese high-speed rail.",
+      "de": ["de-umsteigen", "de-anschluss", "de-abfahrt", "de-fahrplan", "de-sitzplatz"],
+      "zh": ["zh-gao-tie", "zh-zhuan-che", "zh-zhan-tai", "zh-zuo-wei", "zh-chu-fa"]
+    },
+    {
+      "number": 241,
+      "theme": "Old friends & new acquaintances",
+      "conversationStarter": "Each draw a little map of your circle: best friend, old mates, people you only know a bit. Explain it to each other in the other's language: how did you meet, how often are you in touch, and who should your partner get to know next?",
+      "de": ["de-freundschaft", "de-kumpel", "de-kennenlernen", "de-kontakt", "de-befreundet"],
+      "zh": ["zh-gui-mi", "zh-shu-xi", "zh-mo-sheng-ren", "zh-jiao-peng-you", "zh-lian-xi-contact"]
+    },
+    {
+      "number": 242,
+      "theme": "Married life",
+      "conversationStarter": "Interview each other in the other's language about a couple you both know, perhaps your parents: how did they meet, who proposed, who wears a ring, and what is their secret for getting on day after day?",
+      "de": ["de-ehe", "de-ehemann", "de-ehefrau", "de-verheiratet", "de-ring"],
+      "zh": ["zh-zhang-fu", "zh-qi-zi", "zh-jie-zhi", "zh-qiu-hun", "zh-guo-ri-zi"]
+    },
+    {
+      "number": 243,
+      "theme": "Childhood & upbringing",
+      "conversationStarter": "Compare how you were brought up, each in the other's language: who was strict, what were you not allowed to do, and when did you feel grown up? Then agree on one rule you would keep and one you would drop.",
+      "de": ["de-kindheit", "de-erwachsen", "de-streng", "de-erziehen", "de-enkel"],
+      "zh": ["zh-zhang-bei", "zh-xiao-shun", "zh-guan-control", "zh-ting-hua", "zh-dong-shi"]
+    },
+    {
+      "number": 244,
+      "theme": "Delighted, relieved & in a good mood",
+      "conversationStarter": "Take turns telling each other, in the other's language, about three moments this month: one that made you happy, one that got you excited, and one where you were simply relieved. The listener asks why.",
+      "de": ["de-freuen", "de-freude", "de-begeistert", "de-erleichtert", "de-laune"],
+      "zh": ["zh-xin-qing", "zh-xing-fen", "zh-xing-fu", "zh-kuai-le", "zh-fang-xin"]
+    },
+    {
+      "number": 245,
+      "theme": "Down, exhausted & unsure",
+      "conversationStarter": "Make a mood scale from one to ten. Each say in the other's language where you are today and why, and describe one recent day near the bottom. The listener only asks questions; comforting comes in a later session.",
+      "de": ["de-stimmung", "de-erschoepft", "de-verzweifelt", "de-kummer", "de-unsicher"],
+      "zh": ["zh-shang-xin", "zh-yu-men", "zh-wei-qu", "zh-nan-shou", "zh-qing-xu"]
+    },
+    {
+      "number": 246,
+      "theme": "Annoyed & offended",
+      "conversationStarter": "Each name three little things that get on your nerves, in the other's language, without naming your partner! Then tell each other what you look like when you are annoyed and what helps you calm down.",
+      "de": ["de-aergern", "de-genervt", "de-beleidigt", "de-aufregen", "de-beruhigen"],
+      "zh": ["zh-shou-bu-liao", "zh-pi-qi", "zh-leng-jing", "zh-ma-scold", "zh-ren-endure"]
+    },
+    {
+      "number": 247,
+      "theme": "Character: the good sides",
+      "conversationStarter": "Each think of a person you both know and describe their character in the other's language, good sides only, until your partner guesses who it is. Then tell each other which three qualities you like most in one another.",
+      "de": ["de-charakter", "de-zuverlaessig", "de-bescheiden", "de-freundlich", "de-humor"],
+      "zh": ["zh-xing-ge", "zh-shan-liang", "zh-you-mo", "zh-wen-rou", "zh-kao-pu"]
+    },
+    {
+      "number": 248,
+      "theme": "Character: the difficult sides",
+      "conversationStarter": "Be honest and kind: each name two weaknesses of your own in the other's language and give an example. Your partner may add one, gently. Then find the good side hiding in each weakness.",
+      "de": ["de-stur", "de-egoistisch", "de-arrogant", "de-neugierig", "de-geizig"],
+      "zh": ["zh-gu-zhi", "zh-zi-si", "zh-xiao-qi", "zh-hao-qi", "zh-que-dian"]
+    },
+    {
+      "number": 249,
+      "theme": "Good manners",
+      "conversationStarter": "You are visiting each other's families for the first time. Brief each other in the other's language: how do I greet people, what do I call them, what is rude at the table? Then act out arriving at the door.",
+      "de": ["de-bedanken", "de-unterbrechen", "de-begruessen", "de-entschuldigen", "de-duzen"],
+      "zh": ["zh-qing-ke", "zh-da-zhao-hu", "zh-mian-zi", "zh-zun-jing", "zh-cheng-hu"]
+    },
+    {
+      "number": 250,
+      "theme": "Invitations: yes or no",
+      "conversationStarter": "Invite each other to three events in the other's language: one great, one boring, one impossible. Accept one warmly, turn one down politely with a reason, and cancel one at the last minute without hurting anyone.",
+      "de": ["de-einladung", "de-zusagen", "de-absagen", "de-gastgeber", "de-verabschieden"],
+      "zh": ["zh-da-ying", "zh-ju-jue", "zh-zuo-ke", "zh-zhao-dai", "zh-re-qing"]
+    },
+    {
+      "number": 251,
+      "theme": "Agreeing",
+      "conversationStarter": "Take turns making statements about your life together: the best restaurant, the perfect Sunday, who cooks better. The other agrees each time, in the language they are learning, using a different expression every round.",
+      "de": ["de-einverstanden", "de-zustimmen", "de-recht-haben", "de-auf-jeden-fall", "de-unbedingt"],
+      "zh": ["zh-mei-cuo", "zh-you-dao-li", "zh-mei-wen-ti", "zh-xing-ok", "zh-que-shi"]
+    },
+    {
+      "number": 252,
+      "theme": "Disagreeing politely",
+      "conversationStarter": "One of you makes bold claims: 'Winter is the best season', 'Cats are better than dogs'. The other disagrees in the language they are learning, first gently, then firmly. Swap roles, and stay friends.",
+      "de": ["de-widersprechen", "de-auf-keinen-fall", "de-quatsch", "de-dagegen", "de-im-gegenteil"],
+      "zh": ["zh-fan-dui", "zh-bu-yi-ding", "zh-hu-shuo", "zh-bu-xing", "zh-huai-yi"]
+    },
+    {
+      "number": 253,
+      "theme": "Persuading & giving in",
+      "conversationStarter": "Each pick something you want and the other doesn't: a dog, a tent holiday, a new sofa. You have two minutes each to persuade your partner in their language with three good reasons. Then find a compromise, or decide who gives way.",
+      "de": ["de-ueberzeugen", "de-ueberreden", "de-nachgeben", "de-kompromiss", "de-argument"],
+      "zh": ["zh-shuo-fu", "zh-shang-liang", "zh-rang-bu", "zh-li-you", "zh-kao-lv"]
+    },
+    {
+      "number": 254,
+      "theme": "By the way & anyway",
+      "conversationStarter": "Tell each other about your day in the other's language, but wander off the subject twice with 'by the way' and find your way back with 'anyway'. The listener counts the little linking words they hear.",
+      "de": ["de-uebrigens", "de-jedenfalls", "de-sowieso", "de-wie-gesagt", "de-zum-beispiel"],
+      "zh": ["zh-dui-le", "zh-fan-zheng", "zh-zong-zhi", "zh-bi-ru", "zh-shun-bian"]
+    },
+    {
+      "number": 255,
+      "theme": "Really? No way!",
+      "conversationStarter": "Each prepare three pieces of news in the other's language, two true and one invented. The listener reacts to each one with a different exclamation, as dramatically as possible, and then guesses which was made up.",
+      "de": ["de-ach-so", "de-wahnsinn", "de-krass", "de-unglaublich", "de-oje"],
+      "zh": ["zh-zhen-de", "zh-bu-hui-ba", "zh-tian-na", "zh-guai-bu-de", "zh-ai-ya"]
+    },
+    {
+      "number": 256,
+      "theme": "Softening what you say",
+      "conversationStarter": "Each cook up three slightly awkward messages: you don't like the new haircut, the soup is too salty, you'd rather stay in tonight. Say them in the other's language as gently as you can, then compare how blunt each sounds in your own culture.",
+      "de": ["de-ehrlich-gesagt", "de-irgendwie", "de-sozusagen", "de-halt", "de-eher"],
+      "zh": ["zh-lao-shi-shuo", "zh-you-dianr", "zh-kong-pa", "zh-shao-wei", "zh-bu-tai"]
+    },
+    {
+      "number": 257,
+      "theme": "Never mind & we'll see",
+      "conversationStarter": "Plan next weekend together in both languages, but let everything go a little wrong: the tickets are gone, it rains, a friend cancels. React to each setback with a different shrug, and end with a plan that doesn't depend on anything.",
+      "de": ["de-egal", "de-schade", "de-keine-ahnung", "de-mal-sehen", "de-macht-nichts"],
+      "zh": ["zh-suan-le", "zh-kan-qing-kuang", "zh-ke-xi", "zh-mei-ban-fa", "zh-mei-shi"]
+    },
+    {
+      "number": 258,
+      "theme": "Comfort & encouragement",
+      "conversationStarter": "Each tell the other, in their language, about something that is weighing on you or a challenge coming up. The other listens first, then comforts and encourages in the language they are learning. Say afterwards which words helped most.",
+      "de": ["de-troesten", "de-ermutigen", "de-mut", "de-kopf-hoch", "de-unterstuetzen"],
+      "zh": ["zh-an-wei", "zh-gu-li", "zh-zhi-chi", "zh-man-man-lai", "zh-li-jie"]
+    },
+    {
+      "number": 259,
+      "theme": "Gossip & hearsay",
+      "conversationStarter": "Invent a harmless rumour about a film star or a made-up neighbour and pass it on in the other's language, making clear you only heard it. Your partner reacts, doubts it, and promises not to tell. Then talk about how gossip travels in your families.",
+      "de": ["de-klatsch", "de-laestern", "de-tratschen", "de-erfahren", "de-weitersagen"],
+      "zh": ["zh-ba-gua", "zh-ju-shuo", "zh-chuan-spread", "zh-huai-hua", "zh-yuan-lai"]
+    },
+    {
+      "number": 260,
+      "theme": "Criticism, complaints & consideration",
+      "conversationStarter": "Each bring one small, real complaint about living or learning together, and say it in the other's language without blaming. The other accepts it or explains. Finish by naming one considerate thing your partner did this week.",
+      "de": ["de-kritik", "de-vorwurf", "de-beschweren", "de-meckern", "de-ruecksicht"],
+      "zh": ["zh-pi-ping", "zh-bao-yuan", "zh-guai-blame", "zh-jie-shou", "zh-ti-tie"]
+    },
+    {
+      "number": 261,
+      "theme": "Islands, valleys & coasts",
+      "conversationStarter": "Each describe the most beautiful landscape you've ever stood in, in the other's language: was it an island, a valley, a desert, a coast? Then design a dream landscape together and decide what you'd do there for a day.",
+      "de": ["de-natur", "de-insel", "de-tal", "de-kueste", "de-wiese"],
+      "zh": ["zh-zi-ran", "zh-dao-island", "zh-sha-mo", "zh-pu-bu", "zh-sha-tan"]
+    },
+    {
+      "number": 262,
+      "theme": "Leaves, roots & watering",
+      "conversationStarter": "Walk around your home or street and name every plant and its parts in both languages. Then plan a little balcony or window garden: what will you plant, and who waters it when?",
+      "de": ["de-blatt", "de-ast", "de-wurzel", "de-pflanze", "de-wachsen"],
+      "zh": ["zh-ye-zi", "zh-cao", "zh-zhi-wu", "zh-zhong-plant", "zh-jiao-shui"]
+    },
+    {
+      "number": 263,
+      "theme": "On the farm",
+      "conversationStarter": "Make the animal noises of your two languages for each other: what does a cow, a sheep, a hen, a duck say? Guess the animal, then talk about who in your families grew up in the countryside and what life was like there.",
+      "de": ["de-kuh", "de-schaf", "de-huhn", "de-ziege", "de-bauernhof"],
+      "zh": ["zh-niu", "zh-yang-sheep", "zh-ji-chicken", "zh-ya-zi", "zh-nong-cun"]
+    },
+    {
+      "number": 264,
+      "theme": "At the zoo",
+      "conversationStarter": "Plan a trip to the zoo: which animal do you visit first, and which one are you a little scared of? Then each describe an animal without naming it, in the other's language, until your partner guesses.",
+      "de": ["de-baer", "de-wolf", "de-affe", "de-loewe", "de-zoo"],
+      "zh": ["zh-xiong-mao", "zh-lao-hu", "zh-hou-zi", "zh-da-xiang", "zh-dong-wu-yuan"]
+    },
+    {
+      "number": 265,
+      "theme": "Bees, mosquitoes & butterflies",
+      "conversationStarter": "Tell each other which creepy-crawlies you like and which make you run. Who takes the spider outside at your place? Then act out a summer night with a mosquito in the bedroom, in both languages.",
+      "de": ["de-biene", "de-muecke", "de-schmetterling", "de-spinne", "de-stechen"],
+      "zh": ["zh-wen-zi", "zh-chong-zi", "zh-mi-feng", "zh-hu-die", "zh-ding-sting"]
+    },
+    {
+      "number": 266,
+      "theme": "Protecting the environment",
+      "conversationStarter": "Compare how your two countries deal with plastic, rubbish and waste. Then each name one thing you already do for the environment and agree on one small new habit you'll try together this month.",
+      "de": ["de-umwelt", "de-schuetzen", "de-klima", "de-plastik", "de-verschwenden"],
+      "zh": ["zh-huan-jing", "zh-bao-hu", "zh-wu-ran", "zh-su-liao", "zh-lang-fei"]
+    },
+    {
+      "number": 267,
+      "theme": "Heat, shade & sweat",
+      "conversationStarter": "Tell each other about the hottest and the coldest day you remember: where were you, and what did you do? Then decide who at home is always cold and who is always hot, and what the perfect temperature is.",
+      "de": ["de-hitze", "de-schwitzen", "de-frieren", "de-schatten", "de-kuehl"],
+      "zh": ["zh-chu-han", "zh-shai", "zh-liang-kuai", "zh-nuan-huo", "zh-chao-shi-damp"]
+    },
+    {
+      "number": 268,
+      "theme": "Watching & listening",
+      "conversationStarter": "Sit quietly by the window for two minutes. One of you only watches, the other only listens with eyes closed. Then report everything you saw or heard in the other's language, and compare.",
+      "de": ["de-schauen", "de-beobachten", "de-zuhoeren", "de-laerm", "de-stille"],
+      "zh": ["zh-kan-jian", "zh-ting-jian", "zh-jin-shi", "zh-mo-hu", "zh-zi-xi"]
+    },
+    {
+      "number": 269,
+      "theme": "Flu, allergies & dizziness",
+      "conversationStarter": "Play doctor and patient in both languages: one describes three symptoms, the other asks questions and gives advice. Then tell each other what you're allergic to, and what your family always did when you were ill as a child.",
+      "de": ["de-grippe", "de-allergie", "de-niesen", "de-schwindelig", "de-schnupfen"],
+      "zh": ["zh-tou-yun", "zh-guo-min", "zh-la-du-zi", "zh-sang-zi", "zh-e-xin"]
+    },
+    {
+      "number": 270,
+      "theme": "Injections, operations & getting better",
+      "conversationStarter": "Tell each other about a time you were in hospital or had an injection you remember: were you brave? Then say how you like to be looked after while you recover, so your partner knows for next time.",
+      "de": ["de-spritze", "de-operation", "de-erholen", "de-wunde", "de-salbe"],
+      "zh": ["zh-da-zhen", "zh-shou-shu", "zh-zhu-yuan", "zh-hui-fu-recover", "zh-shang-kou"]
+    },
+    {
+      "number": 271,
+      "theme": "Skin, bones & muscles",
+      "conversationStarter": "Point to where your stomach, a muscle or a bone is and let your partner name it in your language. Then tell each other what your body is good at, and which part complains first after a long day.",
+      "de": ["de-blut", "de-knochen", "de-haut", "de-muskel", "de-magen"],
+      "zh": ["zh-pi-fu", "zh-gu-tou", "zh-xie-blood", "zh-ji-rou", "zh-wei"]
+    },
+    {
+      "number": 272,
+      "theme": "Neck, shoulders & knees",
+      "conversationStarter": "Give each other a two-minute massage. The one being massaged gives directions in the other's language: neck, shoulders, lower, harder, softer. Then sing Head, Shoulders, Knees and Toes in both languages.",
+      "de": ["de-hals", "de-schulter", "de-knie", "de-zeh", "de-lippe"],
+      "zh": ["zh-bo-zi", "zh-jian-bang", "zh-xi-gai", "zh-yao-waist", "zh-pi-gu"]
+    },
+    {
+      "number": 273,
+      "theme": "Weight, diet & vitamins",
+      "conversationStarter": "Talk about how your families think about food and weight: what counts as healthy, and what do relatives say out loud? Then each name one thing you'd like to eat more of and one you'd like to give up.",
+      "de": ["de-abnehmen", "de-zunehmen", "de-gewicht", "de-diaet", "de-vitamin"],
+      "zh": ["zh-jian-fei", "zh-ti-zhong", "zh-ying-yang", "zh-chi-su", "zh-jie"]
+    },
+    {
+      "number": 274,
+      "theme": "Stretching & staying fit",
+      "conversationStarter": "Teach each other one exercise or stretch, giving every instruction in your own language while your partner follows. Count the repetitions together, then tell each other where you'll be sore tomorrow.",
+      "de": ["de-dehnen", "de-uebung", "de-fit", "de-muskelkater", "de-bewegung"],
+      "zh": ["zh-duan-lian", "zh-shen-ti", "zh-yu-jia", "zh-la-shen", "zh-li-qi"]
+    },
+    {
+      "number": 275,
+      "theme": "Tents, boats & skis",
+      "conversationStarter": "Plan an outdoor weekend together: camping, fishing, climbing, rowing or skiing? Decide who carries what and who puts up the tent, and tell each other about your best or worst night outdoors.",
+      "de": ["de-klettern", "de-angeln", "de-zelt", "de-ski", "de-boot"],
+      "zh": ["zh-hua-xue", "zh-lu-ying", "zh-zhang-peng", "zh-hua-chuan", "zh-diao-yu"]
+    },
+    {
+      "number": 276,
+      "theme": "Goals, coaches & champions",
+      "conversationStarter": "Watch five minutes of any match together and commentate in each other's language: who scores, what the crowd does, who will win. Then tell each other which sport everyone played at your school and whether you ever won anything.",
+      "de": ["de-tor", "de-rennen", "de-trainer", "de-zuschauer", "de-unentschieden"],
+      "zh": ["zh-ping-pang-qiu", "zh-yu-mao-qiu", "zh-jiao-lian", "zh-guan-zhong", "zh-guan-jun"]
+    },
+    {
+      "number": 277,
+      "theme": "Wood, metal, glass & paper",
+      "conversationStarter": "Walk through your home, touch ten things and say what each is made of in both languages. Then each choose a favourite object and describe how it feels, without saying what it is, until the other guesses.",
+      "de": ["de-holz", "de-metall", "de-stoff", "de-leder", "de-papier"],
+      "zh": ["zh-mu-tou", "zh-bo-li", "zh-zhi", "zh-bu-cloth", "zh-tie"]
+    },
+    {
+      "number": 278,
+      "theme": "Circles, triangles & shapes",
+      "conversationStarter": "One of you describes a simple drawing using only shapes, in the other's language: a big circle, a triangle on top, two straight lines. The other draws without looking. Compare the pictures, then swap.",
+      "de": ["de-kreis", "de-dreieck", "de-quadrat", "de-rund", "de-form"],
+      "zh": ["zh-yuan-round", "zh-xing-zhuang", "zh-san-jiao-xing", "zh-zhi-straight", "zh-wan-bent"]
+    },
+    {
+      "number": 279,
+      "theme": "Metres, kilos & litres",
+      "conversationStarter": "Guess, then measure: how tall is each of you, how wide is the sofa, how much does your bag weigh? Say every number in the other's language, and practise buying fruit by the kilo and by the jin.",
+      "de": ["de-meter", "de-kilo", "de-liter", "de-messen", "de-wiegen"],
+      "zh": ["zh-mi-metre", "zh-gong-li", "zh-gong-jin", "zh-jin-half-kilo", "zh-liang-measure"]
+    },
+    {
+      "number": 280,
+      "theme": "Ice, steam & science",
+      "conversationStarter": "Do a kitchen experiment together: put an ice cube in a glass and boil some water. Describe in both languages what you see happening. Then tell each other what you loved or hated about science at school.",
+      "de": ["de-schmelzen", "de-fluessig", "de-dampf", "de-rauch", "de-wissenschaft"],
+      "zh": ["zh-bing", "zh-jie-bing", "zh-hua-melt", "zh-yan-smoke", "zh-ke-xue"]
+    },
+    {
+      "number": 281,
+      "theme": "Novels & poems",
+      "conversationStarter": "Each bring a book you love, or pull up its cover on your phone. Tell the other, in their language, who wrote it, who the main character is and why it gripped you, without giving away the ending. Then read one page or a short poem aloud to each other and guess what it means.",
+      "de": ["de-roman", "de-autor", "de-seite", "de-gedicht", "de-spannend"],
+      "zh": ["zh-xiao-shuo", "zh-zuo-jia", "zh-ye-page", "zh-shi-poem", "zh-zhu-jue"]
+    },
+    {
+      "number": 282,
+      "theme": "Films & series",
+      "conversationStarter": "Plan a film night. Each of you pitches one film or series from your own country in the other's language: who is in it, what kind of story is it, with or without subtitles? Agree on one, watch ten minutes together, then retell your favourite scene.",
+      "de": ["de-schauspieler", "de-untertitel", "de-szene", "de-serie", "de-komoedie"],
+      "zh": ["zh-yan-yuan", "zh-dao-yan", "zh-zi-mu", "zh-dian-shi-ju", "zh-xi-ju"]
+    },
+    {
+      "number": 283,
+      "theme": "Art & exhibitions",
+      "conversationStarter": "Each choose a painting or photo by an artist from your own country and show it on your phone. Describe it in the other's language: what is in it, which colours, how it makes you feel. Then draw each other in one minute and hold a tiny exhibition on the table.",
+      "de": ["de-kunst", "de-kuenstler", "de-malen", "de-zeichnen", "de-ausstellung"],
+      "zh": ["zh-yi-shu", "zh-hua-jia", "zh-hua-hua", "zh-zhan-lan", "zh-zuo-pin"]
+    },
+    {
+      "number": 284,
+      "theme": "On stage",
+      "conversationStarter": "Put on a two-minute show for each other: a song, a poem, a magic trick or a scene from a film, announced in the other's language. The audience of one claps, then says what they liked best. Afterwards tell each other about the best performance you have ever seen.",
+      "de": ["de-theater", "de-buehne", "de-publikum", "de-vorstellung", "de-klatschen"],
+      "zh": ["zh-biao-yan", "zh-yan-chu", "zh-zhu-chi-ren", "zh-wu-tai", "zh-gu-zhang"]
+    },
+    {
+      "number": 285,
+      "theme": "Stars & fans",
+      "conversationStarter": "Introduce each other to one star from your country: a singer, an actor or an athlete. Explain in the other's language why they are famous and whether you are a fan. Play one song or clip, then decide together: would this person be popular in the other country too?",
+      "de": ["de-beruehmt", "de-star", "de-fan", "de-saenger", "de-beliebt"],
+      "zh": ["zh-you-ming", "zh-ming-xing", "zh-fen-si", "zh-ge-shou", "zh-liu-xing"]
+    },
+    {
+      "number": 286,
+      "theme": "Emperors, kings & castles",
+      "conversationStarter": "Give each other a five-minute history lesson about your country in the other's language: one ruler, one famous building and one century that changed everything. The listener asks three questions, then says which period they would visit with a time machine.",
+      "de": ["de-vergangenheit", "de-jahrhundert", "de-koenig", "de-mauer", "de-schloss"],
+      "zh": ["zh-gu-dai", "zh-huang-di", "zh-chang-cheng", "zh-shi-ji", "zh-chao-dai"]
+    },
+    {
+      "number": 287,
+      "theme": "Customs & manners",
+      "conversationStarter": "Trade survival tips for visiting each other's family: three things that are polite, three that are rude and one superstition, each explained in the other's language. Then play 'typical!': one names a habit, the other calls out which country it belongs to.",
+      "de": ["de-brauch", "de-ueblich", "de-typisch", "de-aberglaube", "de-gastfreundschaft"],
+      "zh": ["zh-feng-su", "zh-jiang-jiu", "zh-ji-hui-taboo", "zh-mi-xin", "zh-ji-li"]
+    },
+    {
+      "number": 288,
+      "theme": "Carnival, Christmas market & New Year's Eve dinner",
+      "conversationStarter": "Describe to each other, in the other's language, how your family celebrates its biggest festival, hour by hour: who comes, what is on the table, what the children get. Then design a festival of your own with one custom from Germany and one from China.",
+      "de": ["de-karneval", "de-weihnachtsmarkt", "de-nikolaus", "de-weihnachtsbaum", "de-oktoberfest"],
+      "zh": ["zh-guo-nian", "zh-bai-nian", "zh-nian-ye-fan", "zh-chu-xi", "zh-deng-long"]
+    },
+    {
+      "number": 289,
+      "theme": "Fate, luck & the zodiac",
+      "conversationStarter": "Work out each other's Chinese zodiac animal and German star sign, and read out what they are supposed to say about you. Is it true? Then tell each other, in the other's language, about a lucky coincidence in your life, and argue it out: was it chance or fate that you two met?",
+      "de": ["de-sternzeichen", "de-schicksal", "de-zufall", "de-drache", "de-pech"],
+      "zh": ["zh-shu-zodiac", "zh-long-dragon", "zh-sheng-xiao", "zh-ming-yun", "zh-qiao-coincidence"]
+    },
+    {
+      "number": 290,
+      "theme": "Reporters & programmes",
+      "conversationStarter": "Interview each other like reporters about your week, each asking five questions in the language you are learning. Then write one headline about your partner's week and read it out like a newsreader. Finish by telling each other which programmes you grew up with.",
+      "de": ["de-journalist", "de-berichten", "de-aktuell", "de-sendung", "de-schlagzeile"],
+      "zh": ["zh-ji-zhe", "zh-bao-dao", "zh-jie-mu", "zh-cai-fang", "zh-mei-ti"]
+    },
+    {
+      "number": 291,
+      "theme": "Government & elections",
+      "conversationStarter": "Explain to each other, simply and in the other's language, how your country is run: who is at the top, how people get there, and what you would change if you were in charge for a day. No arguing: the listener may only ask questions. Then hold a vote on tonight's dinner.",
+      "de": ["de-regierung", "de-wahl", "de-partei", "de-buerger", "de-staat"],
+      "zh": ["zh-zheng-fu", "zh-zheng-zhi", "zh-xuan-ju", "zh-zong-tong", "zh-tou-piao"]
+    },
+    {
+      "number": 292,
+      "theme": "Laws, rights & fines",
+      "conversationStarter": "Compare everyday rules in your two countries, each speaking the other's language: crossing on a red light, noise on Sundays, cycling, sorting rubbish. What costs a fine, and which rule surprised you most? Then write three 'laws' for your own home, each with a right, a duty and a playful punishment.",
+      "de": ["de-gesetz", "de-recht", "de-pflicht", "de-strafe", "de-anwalt"],
+      "zh": ["zh-fa-lu", "zh-lu-shi", "zh-gui-ding", "zh-fa-kuan", "zh-quan-li"]
+    },
+    {
+      "number": 293,
+      "theme": "Fair & equal",
+      "conversationStarter": "Talk about fairness at home and in society, each in the other's language: what do you two share equally, what not, and what was different for your parents and grandparents? Then each finish the sentence 'For me, respect means…' three times.",
+      "de": ["de-gerecht", "de-respekt", "de-verantwortung", "de-gleichberechtigt", "de-tolerant"],
+      "zh": ["zh-gong-ping", "zh-ping-deng", "zh-bao-rong", "zh-ze-ren", "zh-su-zhi"]
+    },
+    {
+      "number": 294,
+      "theme": "Faith & belief",
+      "conversationStarter": "Tell each other, in the other's language, what people around you believed when you were growing up: did your family go to a church or a temple, pray, or keep small rituals at home? Listen with curiosity and without judging. Then describe a holy place you have visited and how it felt.",
+      "de": ["de-religion", "de-kirche", "de-gott", "de-beten", "de-tempel"],
+      "zh": ["zh-zong-jiao", "zh-xin-yang", "zh-jiao-tang", "zh-si-miao", "zh-shen-god"]
+    },
+    {
+      "number": 295,
+      "theme": "Freedom & choice",
+      "conversationStarter": "Each describe, in the other's language, a big choice you made freely and one you felt pushed into. What does freedom mean for you in everyday life: time alone, money of your own, deciding where to live? Then give each other one 'free day' and agree who gets to decide what.",
+      "de": ["de-freiheit", "de-unabhaengig", "de-freiwillig", "de-zwingen", "de-bestimmen"],
+      "zh": ["zh-zi-you", "zh-du-li", "zh-xuan-ze", "zh-bi-force", "zh-zuo-zhu"]
+    },
+    {
+      "number": 296,
+      "theme": "Facts, rumours & proof",
+      "conversationStarter": "Play 'fact or rumour'. Each tell three surprising things about your country or family in the other's language: two true, one invented. The listener asks questions, demands proof and guesses the fake. Then share a rumour you believed for far too long.",
+      "de": ["de-tatsache", "de-quelle", "de-beweisen", "de-wahr", "de-wirklichkeit"],
+      "zh": ["zh-shi-shi", "zh-jia-fake", "zh-zheng-ming", "zh-yao-yan", "zh-zhen-xiang"]
+    },
+    {
+      "number": 297,
+      "theme": "Changing times",
+      "conversationStarter": "Compare three generations: how did your grandparents live, how did your parents, how do you? Tell it in the other's language, with one thing that has developed for the better and one you think is a pity. Then confess to each other where you are secretly old-fashioned.",
+      "de": ["de-veraenderung", "de-entwickeln", "de-modern", "de-altmodisch", "de-generation"],
+      "zh": ["zh-gai-bian", "zh-fa-zhan", "zh-xian-dai", "zh-shi-dai", "zh-guo-shi"]
+    },
+    {
+      "number": 298,
+      "theme": "On the one hand, on the other",
+      "conversationStarter": "Hold a friendly debate in the other's language: city or countryside, cats or dogs, staying in or going out. Each of you must give both sides before deciding. The listener ticks off every linking word, and whoever uses more of them wins.",
+      "de": ["de-einerseits", "de-andererseits", "de-zwar", "de-allerdings", "de-immerhin"],
+      "zh": ["zh-ji-ran", "zh-bu-dan", "zh-jiu-suan", "zh-shen-zhi", "zh-yi-fang-mian"]
+    },
+    {
+      "number": 299,
+      "theme": "Completely, hardly & even",
+      "conversationStarter": "Tell each other three little stories from this week in the other's language, and exaggerate: you hardly slept, you completely forgot, someone even did something unheard of. The listener reacts with surprise, then guesses which details are true and which are only supposedly so.",
+      "de": ["de-voellig", "de-kaum", "de-ueberhaupt", "de-sogar", "de-offenbar"],
+      "zh": ["zh-wan-quan", "zh-gen-ben", "zh-ji-hu", "zh-ju-ran", "zh-zhi-shao"]
+    },
+    {
+      "number": 300,
+      "theme": "Fifteen hundred words: an award ceremony",
+      "conversationStarter": "Fifteen hundred words each: time for your own award ceremony! Make each other a certificate with three titles of honour, such as 'master of the tones' or 'queen of the long word'. Hand it over with a short speech in the other's language, take a photo to remember the day, then say out loud which milestone you want to celebrate next.",
+      "de": ["de-meilenstein", "de-jubilaeum", "de-fest", "de-rede", "de-urkunde"],
+      "zh": ["zh-li-cheng-bei", "zh-cheng-jiu", "zh-yi-shi", "zh-zheng-shu", "zh-ji-nian"]
     }
   ]
 }

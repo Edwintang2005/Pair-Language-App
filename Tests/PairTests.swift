@@ -638,6 +638,16 @@ struct PracticeDrillTests {
         #expect(PastTense.gePlacement(infinitive: "anrufen", participle: "angerufen") == .afterPrefix("an"))
     }
 
+    @Test func reflexiveVerbsKeepTheirSich() throws {
+        let content = try ContentLibrary.loadBundled()
+        let remember = try word(content, "de-erinnern")
+        #expect(remember.grammarLine == "er erinnert sich · hat sich erinnert")
+        var rng = SeededRNG(state: 5)
+        let question = try #require(PastTense.question(for: remember, using: &rng))
+        #expect(question.answer == "hat sich erinnert")
+        #expect(question.options.allSatisfy { $0.contains(" sich ") })
+    }
+
     @Test func pastTenseQuestionsMixHabenAndSein() throws {
         let content = try ContentLibrary.loadBundled()
         var rng = SeededRNG(state: 5)
@@ -977,9 +987,9 @@ struct SecondExampleTests {
 
     @Test func curriculumSize() throws {
         let content = try ContentLibrary.loadBundled()
-        #expect(content.sessionCount == 200)
-        #expect(content.words.values.filter { $0.language == .german }.count == 1000)
-        #expect(content.words.values.filter { $0.language == .chinese }.count == 1000)
+        #expect(content.sessionCount == 300)
+        #expect(content.words.values.filter { $0.language == .german }.count == 1500)
+        #expect(content.words.values.filter { $0.language == .chinese }.count == 1500)
     }
 
     @Test func everyWordHasTwoExamples() throws {

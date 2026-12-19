@@ -40,10 +40,19 @@ struct GermanNoun: Codable, Hashable {
 }
 
 struct GermanVerb: Codable, Hashable {
+    /// With "sich" in place for reflexive verbs: "erholt sich", "regt sich auf".
     let present3sg: String
     let participle: String
     /// "haben" or "sein"
     let auxiliary: String
+    /// Used with "sich" (sich freuen, sich erholen), so the perfect is "hat sich gefreut".
+    var reflexive: Bool? = nil
+
+    /// The perfect after "er": "hat gemacht", "ist gegangen", "hat sich gefreut".
+    var perfect: String {
+        let aux = auxiliary == "sein" ? "ist" : "hat"
+        return reflexive == true ? "\(aux) sich \(participle)" : "\(aux) \(participle)"
+    }
 }
 
 struct MeasureWord: Codable, Hashable {
@@ -91,8 +100,7 @@ struct Word: Codable, Hashable, Identifiable {
             return "usually no plural"
         }
         if let verb {
-            let aux = verb.auxiliary == "sein" ? "ist" : "hat"
-            return "er \(verb.present3sg) · \(aux) \(verb.participle)"
+            return "er \(verb.present3sg) · \(verb.perfect)"
         }
         if let measureWord {
             return "measure word: \(measureWord.word) (\(measureWord.pinyin))"

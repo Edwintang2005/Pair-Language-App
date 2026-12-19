@@ -118,6 +118,12 @@ def check_de(w):
                 err(f"{wid}: verb needs verb.{f}")
         if v.get("auxiliary") not in {"haben", "sein"}:
             err(f"{wid}: verb.auxiliary must be haben or sein")
+        if "reflexive" in v and v["reflexive"] is not True:
+            err(f"{wid}: verb.reflexive is only for reflexive verbs: true, or leave it out")
+        if v.get("reflexive") and "sich" not in v.get("present3sg", "").split():
+            err(f"{wid}: reflexive verbs show sich in present3sg ('erholt sich', 'regt sich auf')")
+        if not v.get("reflexive") and "sich" in v.get("present3sg", "").split():
+            err(f"{wid}: present3sg has sich: set verb.reflexive to true")
     elif "verb" in w:
         err(f"{wid}: 'verb' block on a non-verb")
 
